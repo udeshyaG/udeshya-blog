@@ -1,0 +1,18 @@
+baseURL: https://udeshyablogs.dev/
+locale: en-us
+title: Udeshya blogs
+theme: ["PaperMod"]
+
+params:
+  homeInfoParams:
+    Title: Hi, Im Udeshya
+    Content: >
+      I am a Site Reliability Engineer (SRE) at Phonepe. I write about Tech, books and music
+
+  socialIcons: 
+    - name: github
+      url: "https://github.com/udeshyaG"
+    - name: linkedin
+      url: "https://in.linkedin.com/in/udeshya-giri-601ab462"
+
+
